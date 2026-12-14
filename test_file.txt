@@ -28,7 +28,7 @@ S10003771/2019;itp80H HErsatz;Röchling CZ;16.9.2026;Objednat díly;objednat tě
 S10003613--/2016;itp80H-12 H4;Röchling CZ;16.9.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
 14-864088/2009;itp80H/0349685;Röchling CZ;16.9.2026;Objednat díly;;27.11.2026;1;;;;Původní OK;Původní OK;Původní OK;Původní OK;Nutno objednat;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
 32-951020/2010;itp80/0349682;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
-165303-01-01/2002;itp E2;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
+_place_holder;;;;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
 S10005870/2017;itp 80H-12 H1;Röchling SK;16.9.2026;Diagnostika;špatný průtok přes měděné hadičky, možná ještě odzkoušet;16.9.2026;1;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Nutno objednat;Původní OK;;
 42-864088/2009;itp 80H/0349685;Röchling SK;16.9.2026;Objednat díly;;16.9.2026;1;dávno;2;;Původní OK;Nutno objednat;Původní OK;Původní OK;Vyměněno;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
 15-864088/2009;itp/0346626;Röchling SK;16.9.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
@@ -76,12 +76,12 @@ S10001231--/2016;itp80H-12 E12;Röchling CZ;9.11.2026;Objednat díly;K VYŘAZEN�
 54-864088/2009;itp80H/0349685;Röchling CZ;9.11.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
 278195-01-02/2014;itp80H-12 H3;Röchling CZ;9.11.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
 S10003612--/2016;itp80H-12 H1;Röchling CZ;9.11.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
-S10005594/2017;itp80H-12 E2;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
-165303-01-01/2002;itp E3;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
-165303-01-01/2002;itp E2;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
-S10005595/2017;itp80H-12 E7;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
-164301-01-02/2001;itp E2;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
-278195-01-01/2014;itp80H-12 E6;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
+S10005594/2017;itp80H-12 E2;Röchling CZ;3.12.2026;Objednat díly;K VYŘAZENÍ;14.12.2026;1;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Nutno objednat;Původní OK;;
+165303-01-01/2002;itp E3;Röchling CZ;3.12.2026;OK;vyměněna pojistka;14.12.2026;1;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Vyměněno;Původní OK;;
+165303-01-01/2002;itp E2;Röchling CZ;3.12.2026;Objednat díly;stykač;14.12.2026;1;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Nutno objednat;Původní OK;;
+S10005595/2017;itp80H-12 E7;Röchling CZ;3.12.2026;OK;po diagnostice ok;14.12.2026;1;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
+164301-01-02/2001;itp E2;Röchling CZ;3.12.2026;Objednat díly;K VYŘAZENÍ;14.12.2026;1;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Nutno objednat;Původní OK;;
+278195-01-01/2014;itp80H-12 E6;Röchling CZ;3.12.2026;OK;po diagnostice ok;14.12.2026;1;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
 S10006029/2017;itp80H-12 H12;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
 285771-02-01/2015;itp80H-12 H6;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
 165895-03-01/2002;itp80-H2;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
@@ -89,5 +89,5 @@ S10006029/2017;itp80H-12 H12;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní 
 S10001235--/2016;itp80H-12 H6;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
 19-864088/2009;itp80H/0349685;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
 293350-02-02/2016;itp80H-12 H12;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
-293350-01-01/2016;itp80H-12 H12;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
+293350-01-01/2016;itp80H-12 H12;Röchling CZ;3.12.2026;OK;po diagnostice ok;14.12.2026;1;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
 269719-01-01/2013;itp80H-06 H4;Röchling CZ;3.12.2026;Diagnostika;;;;;;;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;Původní OK;;
